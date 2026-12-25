@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Lodha · Plans &amp; interiors</title>
+<meta name="description" content="An independent archive of Lodha residential projects. Explore floor plans, interiors, room measurements and published pricing.">
+<meta name="robots" content="noindex, nofollow, noimageindex">
+<link rel="icon" href="data:,"><link rel="stylesheet" href="atlas.css"></head>
+<body>
+<header><a class="brand" href="#" aria-label="Lodha archive home"><img src="lodha.svg" width="122" height="20" alt="Lodha"><span class="over">Independent archive</span></a>
+<label class="query"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="10" cy="10" r="7"/><path d="m15 15 7 7"/></svg><input id="search" type="search" placeholder="Search projects, cities" aria-label="Search projects, cities and towers"></label>
+</header>
+<main>
+<section id="intro"><div><h1>Plans &amp; interiors</h1></div><div id="numbers"></div></section>
+<div class="tools"><div class="bar">
+<nav aria-label="Browse">
+<button data-kind="">All projects <small></small></button><button data-kind="plans">Plans <small></small></button><button data-kind="Interior">Interiors <small></small></button><button id="fav">Saved</button>
+</nav>
+<div class="filters">
+<select id="city" aria-label="City"><option value="">All cities</option></select>
+<select id="bed" aria-label="Bedrooms"><option value="">Any BHK</option></select>
+<button id="more" aria-expanded="false" aria-controls="advanced"><svg viewBox="0 0 24 24"><path d="M2 7h5m4 0h11M2 17h11m4 0h5"/><circle cx="9" cy="7" r="2"/><circle cx="15" cy="17" r="2"/></svg>Filters</button>
+<select aria-label="Sort results" id="sort"><option value="featured">Highlights first</option><option value="az">Name A–Z</option><option value="plans">Most plans</option><option value="interiors">Most interiors</option></select>
+<button id="clear">Reset all</button>
+<div class="modes"><button id="tiles" aria-label="Grid view" aria-pressed="true"><svg viewBox="0 0 24 24" style="fill:currentColor;stroke:none"><path d="M2 2h8v8H2zM14 2h8v8h-8zM2 14h8v8H2zM14 14h8v8h-8z"/></svg></button><button id="lines" aria-label="List view" aria-pressed="false"><svg viewBox="0 0 24 24"><path d="M2 5h20M2 12h20M2 19h20"/></svg></button></div></div></div>
+<div id="advanced" hidden><label>Collection <select id="kind" aria-label="Collection"><option value="">All records</option><option value="rera">MahaRERA drawings</option><option value="tour">Same-home tours</option><option value="official">Lodha website</option><option value="plans">With plans</option><option value="both">Plans & interiors</option><option value="matched">Both in one listing or tour</option><option value="Interior">Interiors</option><option value="rooms">Room dimensions</option><option value="Floor">Whole floors</option><option value="Site">Site plans</option><option value="pdf">Brochures</option><option value="officialGap">Missing · Lodha website</option><option value="gaps">All missing plans</option></select></label><label>Area basis <select id="basis"><option value="">Any stated basis</option><option>Carpet</option><option>Saleable</option><option>Built-up</option></select></label>
+<label>Min sq ft <input type="number" min="0" id="amin" placeholder="0"></label><label>Max sq ft <input type="number" min="0" id="amax" placeholder="Any"></label>
+<label>Max price (₹ Cr) <input id="budget" min="0" type="number" step=".1" placeholder="Any"></label><small>Filters use individual offers with stated figures. Project ranges are excluded from numeric filters.</small></div></div>
+<div class="status"><strong id="count" aria-live="polite"></strong><span id="filterStatus"></span></div>
+<div id="grid"></div><button id="next">Show more records ↓</button>
+<footer><button id="info">About the data ↗</button><span>Independent reference · Unaffiliated with Lodha</span><button id="top">Top ↑</button></footer>
+</main>
+<dialog id="project" aria-label="Project details"></dialog>
+<dialog id="viewer" aria-label="Image viewer"></dialog>
+<dialog id="note" aria-label="About the data"><button class="close" aria-label="Close" onclick="this.parentNode.close()">×</button><div class="over">RESEARCH NOTES &nbsp; / &nbsp; 17 DEC 2026</div><h2>Reading the atlas</h2>
+<p>The collection starts with 91 residential pages from <a href="https://www.lodhagroup.com/sitemap" target="_blank" rel="noopener">Lodha’s directory</a>. It includes past releases, marketing names, phases and individual towers from portals. Several entries can refer to one development. Some records contain only a source link or price.</p>
+<p><b>Matching interiors.</b> The strongest pairing is a designer’s plan and photographs of the same home. A resale advert can contain examples of several units. Photos in the same listing, other homes with the same BHK and general project images are labelled separately. Listings may contain renders, show flats or mislabelled photos.</p>
+<p><b>Same-home tours.</b> Each set includes a single apartment’s plan and its published room photos. The layouts were checked against visible features. The original publishers identify the homes. The photos may show a furnished or staged version of the space.</p>
+<p><b>Dimensions.</b> Measurements come from Dwello and agency floor plans, in the stated units. Areas marked saleable, built-up or unspecified are not interchangeable with carpet areas. Check the latest sanctioned drawings before design work.</p>
+<p><b>Approval sheets.</b> The MahaRERA collection includes submitted plans, sections and site layouts. Select a sheet to open the original PDF. Earlier and revised designs may both appear. The regulator’s online record may require a CAPTCHA.</p>
+<p><b>Prices.</b> Figures are a research snapshot. The source may predate collection. ₹1 Cr equals ₹100 lakh. Rates, resale asks and developer starting prices reflect different offers. No cost has been estimated from a different flat.</p>
+<p><b>Using the archive.</b> Open a project and select a drawing to zoom, pan, compare or view its source. Bookmarks use local browser storage when available. Web references require internet. Images and drawings belong to their respective creators. This independent archive is unaffiliated with Lodha.</p></dialog>
+<script src="catalog.js"></script><script src="atlas.js"></script>
+</body></html>
